@@ -43,15 +43,6 @@
   width: 150px;
 }
 
-.about__gold-box {
-  position: absolute;
-  z-index: 2;
-  bottom: 4%;
-  right: -12%;
-  width: 130px;
-  filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.35));
-}
-
 .eyebrow {
   margin-bottom: 4px;
 }

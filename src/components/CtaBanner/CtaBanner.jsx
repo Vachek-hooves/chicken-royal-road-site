@@ -13,7 +13,7 @@ function CtaBanner() {
         <h2>
           Ready to explore
           <br />
-          the <span className="cta-banner__accent">royal</span> waters?
+          the <span className="cta-banner__accent">royal</span> railways?
         </h2>
         <p>Discover the world of Chicken Royal Road and experience its unique gameplay mechanics.</p>
 

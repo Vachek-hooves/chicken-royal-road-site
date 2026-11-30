@@ -4,9 +4,9 @@ import step3 from '../../assets/how-to-play/step-3.webp'
 import './HowToPlay.css'
 
 const STEPS = [
-  { image: step1, alt: 'Step 01 — Choose Your Stake: set your starting stake and prepare your royal ship for the journey ahead.' },
-  { image: step2, alt: 'Step 02 — Navigate the Waters: advance through dangerous ocean lanes filled with sharks, pirate ships, and unpredictable obstacles.' },
-  { image: step3, alt: 'Step 03 — Collect Your Reward: secure your current result or continue sailing as the multiplier increases with every successful step.' },
+  { image: step1, alt: 'Step 01 — Choose Your Stake: set your starting stake and prepare your royal train for the journey ahead.' },
+  { image: step2, alt: 'Step 02 — Navigate the Railway: advance through dangerous railway lanes filled with trains and unpredictable obstacles.' },
+  { image: step3, alt: 'Step 03 — Collect Your Reward: secure your current result or continue riding as the multiplier increases with every successful step.' },
 ]
 
 function HowToPlay() {

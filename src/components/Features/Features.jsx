@@ -4,8 +4,8 @@ import feature3 from '../../assets/features/feature-3.webp'
 import './Features.css'
 
 const FEATURES = [
-  { image: feature1, alt: 'Feature 01 — Royal Ship: set sail aboard a distinctive royal vessel designed for an unforgettable ocean adventure.' },
-  { image: feature2, alt: 'Feature 02 — Dangerous Waters: encounter sharks, sea mines, whirlpools, and other unexpected obstacles along the route.' },
+  { image: feature1, alt: 'Feature 01 — Royal Road: set sail aboard a distinctive royal vessel designed for an unforgettable railway adventure.' },
+  { image: feature2, alt: 'Feature 02 — Dangerous Railways: encounter trains and other unexpected obstacles along the route.' },
   { image: feature3, alt: 'Feature 03 — Rising Multipliers: every successful step increases the multiplier, creating an engaging risk-and-reward decision.' },
 ]
 
@@ -16,7 +16,7 @@ function Features() {
         <div className="section-heading">
           <span className="eyebrow">👑 Game Features</span>
           <h2>Built for an unforgettable adventure.</h2>
-          <p>A distinctive combination of simple mechanics, dynamic obstacles, and an unforgettable nautical world.</p>
+          <p>A distinctive combination of simple mechanics, dynamic obstacles, and an unforgettable railway world.</p>
         </div>
 
         <div className="features__grid">

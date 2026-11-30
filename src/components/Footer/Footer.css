@@ -1,9 +1,20 @@
 .site-footer {
   position: relative;
   overflow: hidden;
-  background: var(--color-navy-deep);
+  background-color: var(--color-navy-deep);
+  background-size: cover;
+  background-position: center;
   color: var(--color-white);
   padding-top: 72px;
+}
+
+.site-footer__watermark {
+  position: absolute;
+  top: 12%;
+  right: 6%;
+  width: 150px;
+  opacity: 0.6;
+  pointer-events: none;
 }
 
 .site-footer__inner {

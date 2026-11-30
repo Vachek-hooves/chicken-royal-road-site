@@ -20,9 +20,9 @@ function Hero() {
             <span className="hero__title-line">Chicken</span>
             <span className="hero__title-line hero__title-line--accent">Royal Road</span>
           </h1>
-          <p className="hero__subtitle">The ocean is yours to conquer.</p>
+          <p className="hero__subtitle">The railways is yours to conquer.</p>
           <p className="hero__text">
-            Embark on a thrilling crash-style adventure across dangerous waters. Navigate
+            Embark on a thrilling crash-style adventure across dangerous railways. Navigate
             unpredictable obstacles, increase your multiplier, and decide when to claim your
             reward.
           </p>
@@ -44,7 +44,7 @@ function Hero() {
         </div>
 
         <div className="hero__visual">
-          <img src={mascot} alt="Chicken Royal Road king mascot looking through a spyglass" />
+          <img src={mascot} alt="Chicken Royal Road mascot looking through a spyglass" />
         </div>
       </div>
 

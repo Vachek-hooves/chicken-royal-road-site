@@ -1,4 +1,6 @@
-import logoPrimary from '../../assets/brand/logo-primary.webp'
+import footerLogo from '../../assets/footer/footer-logo.webp'
+import footerBg from '../../assets/footer/footer-bg.webp'
+import wheelWatermark from '../../assets/footer/wheel-watermark.webp'
 import './Footer.css'
 
 const EXPLORE_LINKS = [
@@ -12,11 +14,13 @@ const LEGAL_LINKS = ['Privacy Policy', 'Terms & Conditions', 'Responsible Gaming
 
 function Footer() {
   return (
-    <footer className="site-footer">
+    <footer className="site-footer" style={{ backgroundImage: `url(${footerBg})` }}>
+      <img className="site-footer__watermark" src={wheelWatermark} alt="" aria-hidden="true" />
+
       <div className="container site-footer__inner">
         <div className="site-footer__brand">
-          <img src={logoPrimary} alt="Chicken Royal Road" />
-          <p>Chicken Royal Road is a crash-style adventure game that takes players across dangerous ocean routes in search of greater rewards.</p>
+          <img src={footerLogo} alt="Chicken Royal Road" />
+          <p>Chicken Royal Road is a crash-style adventure game that takes players across dangerous railway routes in search of greater rewards.</p>
           <a href="#contact" className="btn btn-primary">
             Contact Sales
           </a>

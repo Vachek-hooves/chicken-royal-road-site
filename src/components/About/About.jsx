@@ -1,7 +1,6 @@
 import dockBg from '../../assets/about/dock-bg.webp'
 import phoneMockup from '../../assets/about/phone-mockup.webp'
 import multiplierBadge from '../../assets/about/multiplier-badge.webp'
-import goldBox from '../../assets/about/gold-box.webp'
 import dynamicIcon from '../../assets/about/dynamic-icon.webp'
 import risingIcon from '../../assets/about/rising-icon.webp'
 import riskIcon from '../../assets/about/risk-icon.webp'
@@ -33,19 +32,18 @@ function About() {
           <img className="about__bg" src={dockBg} alt="" aria-hidden="true" />
           <img className="about__phone" src={phoneMockup} alt="Chicken Royal Road home screen on mobile" />
           <img className="about__badge" src={multiplierBadge} alt="" aria-hidden="true" />
-          <img className="about__gold-box" src={goldBox} alt="" aria-hidden="true" />
         </div>
 
         <div className="about__copy">
           <span className="eyebrow">👑 About the Game</span>
-          <h2>A royal journey across dangerous waters.</h2>
+          <h2>A royal journey across dangerous railway.</h2>
           <p>
             Meet Chicken Royal Road, an exciting crash-style game that takes players on an
-            unpredictable journey across a dangerous ocean.
+            unpredictable journey across a dangerous railway.
           </p>
           <p>
-            Guide a royal chicken aboard its ship, navigate through challenging obstacles, and
-            watch the multiplier increase with every successful step.
+            Guide a royal chicken, navigate through challenging obstacles, and watch the
+            multiplier increase with every successful step.
           </p>
           <p className="about__highlight">The further the journey goes, the greater the potential reward.</p>
 
