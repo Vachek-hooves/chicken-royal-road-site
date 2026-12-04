@@ -7,6 +7,7 @@ const EXPLORE_LINKS = [
   { label: 'About', href: '#about' },
   { label: 'How to Play', href: '#how-to-play' },
   { label: 'Features', href: '#features' },
+  { label: 'Reviews', href: '#reviews' },
   { label: 'Contact Sales', href: '#contact' },
 ]
 
