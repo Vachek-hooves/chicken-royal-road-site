@@ -1,6 +1,7 @@
 import dockBg from '../../assets/about/dock-bg.webp'
 import phoneMockup from '../../assets/about/phone-mockup.webp'
 import multiplierBadge from '../../assets/about/multiplier-badge.webp'
+import goldBox from '../../assets/about/gold-box.webp'
 import dynamicIcon from '../../assets/about/dynamic-icon.webp'
 import risingIcon from '../../assets/about/rising-icon.webp'
 import riskIcon from '../../assets/about/risk-icon.webp'
@@ -32,6 +33,7 @@ function About() {
           <img className="about__bg" src={dockBg} alt="" aria-hidden="true" />
           <img className="about__phone" src={phoneMockup} alt="Chicken Royal Road home screen on mobile" />
           <img className="about__badge" src={multiplierBadge} alt="" aria-hidden="true" />
+          <img className="about__gold-box" src={goldBox} alt="" aria-hidden="true" />
         </div>
 
         <div className="about__copy">

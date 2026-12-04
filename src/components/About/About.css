@@ -33,14 +33,25 @@
   position: relative;
   z-index: 1;
   width: 260px;
+  margin-top: -28px;
 }
 
 .about__badge {
   position: absolute;
   z-index: 2;
-  top: -6%;
+  top: -16%;
   left: -14%;
   width: 150px;
+}
+
+.about__gold-box {
+  position: absolute;
+  z-index: 2;
+  top: 45%;
+  right: -16%;
+  width: 130px;
+  transform: translateY(-50%);
+  filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.35));
 }
 
 .eyebrow {
