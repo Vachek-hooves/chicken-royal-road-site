@@ -34,6 +34,7 @@
   z-index: 1;
   width: 260px;
   margin-top: -28px;
+  transform: translateY(-10%);
 }
 
 .about__badge {
@@ -47,10 +48,9 @@
 .about__gold-box {
   position: absolute;
   z-index: 2;
-  top: 45%;
+  bottom: -6%;
   right: -16%;
-  width: 130px;
-  transform: translateY(-50%);
+  width: 260px;
   filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.35));
 }
 
@@ -144,5 +144,15 @@
 
   .about__features li {
     text-align: left;
+  }
+}
+
+@media (max-width: 480px) {
+  .about__features h3 {
+    font-size: 14px;
+  }
+
+  .about__features p {
+    font-size: 13px;
   }
 }

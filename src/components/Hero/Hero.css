@@ -48,21 +48,15 @@
 
 .hero__title {
   margin-top: 16px;
-  font-size: clamp(40px, 6vw, 64px);
   display: flex;
   flex-direction: column;
+  gap: 4px;
 }
 
 .hero__title-line {
-  color: var(--color-white);
-  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.15);
-}
-
-.hero__title-line--accent {
-  background: var(--gradient-primary);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  width: auto;
+  height: clamp(36px, 5vw, 56px);
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.35));
 }
 
 .hero__subtitle {

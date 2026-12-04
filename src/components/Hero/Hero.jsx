@@ -1,6 +1,8 @@
 import { useState } from 'react'
 import heroBg from '../../assets/hero/hero-bg.webp'
 import mascot from '../../assets/hero/mascot.webp'
+import chickenText from '../../assets/hero/chicken-text.webp'
+import royalRoadText from '../../assets/hero/royal-road-text.webp'
 import VideoModal from '../VideoModal/VideoModal'
 import { TRAILER_YOUTUBE_ID } from '../../config/site'
 import './Hero.css'
@@ -17,8 +19,8 @@ function Hero() {
         <div className="hero__copy">
           <span className="eyebrow eyebrow--light">The Next Chicken Adventure</span>
           <h1 className="hero__title">
-            <span className="hero__title-line">Chicken</span>
-            <span className="hero__title-line hero__title-line--accent">Royal Road</span>
+            <img className="hero__title-line" src={chickenText} alt="Chicken" />
+            <img className="hero__title-line" src={royalRoadText} alt="Royal Road" />
           </h1>
           <p className="hero__subtitle">The railways is yours to conquer.</p>
           <p className="hero__text">
