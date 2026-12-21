@@ -25,6 +25,12 @@ async function run() {
   })
   try {
     const page = await browser.newPage()
+    // Keep Google Analytics from counting every build as a visit.
+    await page.setRequestInterception(true)
+    page.on('request', (request) => {
+      if (/googletagmanager\.com|google-analytics\.com/.test(request.url())) request.abort()
+      else request.continue()
+    })
     // Firestore keeps a long-lived connection open, so networkidle never
     // fires — wait for the page to load and React to mount instead.
     await page.goto(url, { waitUntil: 'load', timeout: 30000 })
