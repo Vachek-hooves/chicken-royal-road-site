@@ -9,6 +9,7 @@ const EXPLORE_LINKS = [
   { label: 'Features', href: '#features' },
   { label: 'Reviews', href: '#reviews' },
   { label: 'Contact Sales', href: '#contact' },
+  { label: 'Chicken Road FAQ', href: '/chicken-road/' },
 ]
 
 const LEGAL_LINKS = ['Privacy Policy', 'Terms & Conditions', 'Responsible Gaming']
